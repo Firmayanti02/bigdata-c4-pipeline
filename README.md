@@ -107,7 +107,6 @@ Berkas hasil: `results/benchmark.csv` (semua run), `results/benchmark_summary.cs
 ├── notebooks/        # 01_ingestion_eda, 02_cleaning, 03_dedup, 04_benchmark
 ├── src/config.py     # jalur dan konfigurasi Spark bersama
 ├── results/          # statistik dan hasil benchmark (file kecil)
-└── docs/             # laporan akhir (laporan.md) dan catatan serah terima antar tahap
 ```
 Data (JSON/Parquet) **tidak** disimpan di repo.
 
