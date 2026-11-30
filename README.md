@@ -95,7 +95,7 @@ Berkas hasil: `results/benchmark.csv` (semua run), `results/benchmark_summary.cs
 
 | Kontributor | Pekerjaan | Status |
 |---|---|---|
-| 1 | Setup repository, dan README | Setup repo selesai; laporan akhir: draf tersedia di `docs/laporan.md`, tinggal finalisasi |
+| 1 | Setup repository, dan README | Setup repo selesai |
 | 2 | Tahap 1: Ingestion & EDA | Selesai |
 | 3 | Tahap 2: Cleaning | Selesai |
 | 4 | Tahap 3: Deduplikasi | Selesai |
