@@ -1,0 +1,44 @@
+{
+  "n_bronze": 3563173,
+  "n_after_min_length_filter": 3410483,
+  "n_after_min_and_max_length_filter": 3388384,
+  "pct_kept_after_min": 95.71,
+  "pct_kept_final": 95.09,
+  "min_chars_threshold": 200,
+  "max_chars_threshold": 20000,
+  "threshold_justification": "MIN_CHARS=200 membuang dokumen sangat pendek (4,3% dari Bronze) dan mempertahankan 95,7%; MAX_CHARS=20000 membuang outlier ekstrem (0,65% dari yang lolos filter min; p99 panjang mentah 15.744, maks 183.583) untuk mencegah partisi/tugas yang timpang.",
+  "retention_table": [
+    [
+      0,
+      71811,
+      100.0
+    ],
+    [
+      100,
+      71376,
+      99.39
+    ],
+    [
+      200,
+      68802,
+      95.81
+    ],
+    [
+      500,
+      55254,
+      76.94
+    ],
+    [
+      1000,
+      39421,
+      54.9
+    ]
+  ],
+  "clean_pass_seconds": 3298.1,
+  "silver_write_seconds": 115.9,
+  "silver_size_gb": 4.3,
+  "silver_sample_rows": 68283,
+  "three_versions_verified_identical": true,
+  "word_count_check": "0 beda dari 17024 dokumen sampel",
+  "silver_drops_original_text_column": true
+}
