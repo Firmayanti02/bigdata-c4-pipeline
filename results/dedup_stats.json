@@ -1,0 +1,78 @@
+{
+  "exact_dedup": {
+    "n_silver": 3388384,
+    "n_unique_after_exact": 3388232,
+    "n_exact_duplicates": 152,
+    "pct_exact_duplicates": 0.004,
+    "n_duplicate_groups": 46,
+    "max_copies_of_one_text": 34,
+    "hash_index_seconds": 205.0,
+    "gold_write_seconds": 139.8,
+    "normalization": "lower(text_clean); spasi sudah dipadatkan di Peran 2",
+    "kept_document": "doc_id terkecil per hash (deterministik)",
+    "n_url_duplicates_not_removed": 0,
+    "eda_hint_for_comparison": {
+      "approx_duplicates": 202296,
+      "note": "approx_count_distinct, galat ~5%, basis Bronze text mentah sebelum filter; hanya petunjuk"
+    }
+  },
+  "variant_comparison_on_sample": {
+    "sample_docs": 68283,
+    "dropDuplicates_seconds": 9.45,
+    "hash_index_seconds": 9.63,
+    "same_count": true,
+    "note": "persentase duplikat sampel TIDAK mewakili korpus (peluang salinan ikut terambil = fraksi sampel)"
+  },
+  "near_dedup": {
+    "method": "MinHashLSH pada subset berbasis domain",
+    "n_domains": 3,
+    "n_input_docs": 3925,
+    "shingle_n": 5,
+    "num_hash_tables": 3,
+    "num_features": 1048576,
+    "jaccard_distance_threshold": 0.3,
+    "synthetic_docs": 300,
+    "synthetic_recall": 1.0,
+    "n_pairs_real": 2880,
+    "n_docs_removed": 244,
+    "n_after_near_dedup": 3681,
+    "minhash_seconds": 43.8,
+    "scaling": [
+      {
+        "fraction": 0.1,
+        "n_docs": 420,
+        "seconds": 7.3
+      },
+      {
+        "fraction": 0.25,
+        "n_docs": 1047,
+        "seconds": 9.3
+      },
+      {
+        "fraction": 0.5,
+        "n_docs": 2167,
+        "seconds": 14.3
+      },
+      {
+        "fraction": 1.0,
+        "n_docs": 4225,
+        "seconds": 43.8
+      }
+    ],
+    "limitations": [
+      "Dijalankan pada subset berbasis domain, bukan 100% Gold",
+      "Duplikat lintas domain tidak terdeteksi",
+      "Angka tidak boleh diekstrapolasikan ke seluruh korpus",
+      "Strategi buang-B bisa membuang berlebih pada rantai kemiripan"
+    ],
+    "diagnostics": {
+      "removed_by_domain": {
+        "do5.b00kmedia.ru": 244
+      },
+      "docs_in_at_least_one_pair": 352,
+      "docs_kept_as_representative": 108,
+      "max_pairs_for_one_doc": 107,
+      "pattern": "templat teks promosi ebook/manual yang hanya berbeda pada judul; tidak tertangkap exact dedup"
+    }
+  }
+}
