@@ -1,0 +1,192 @@
+{
+  "raw_files": 10,
+  "raw_total_mb": 7813,
+  "bronze_parquet_mb": 4724,
+  "n_partitions_read": 62,
+  "eda": {
+    "n_docs": 3563173,
+    "null_text": 0,
+    "empty_text": 0,
+    "null_url": 0,
+    "null_date": 0,
+    "distinct_url_approx": 3540869,
+    "distinct_text_approx": 3360877,
+    "min_date": "2019-04-18 10:13:35",
+    "max_date": "2019-04-26 17:35:19",
+    "avg_len": 2152.0401686923424,
+    "max_len": 183583,
+    "len_p50_p90_p99": [
+      1151,
+      4619,
+      15744
+    ]
+  },
+  "top_domains": [
+    {
+      "domain": "www.nytimes.com",
+      "count": 1401
+    },
+    {
+      "domain": "en.wikipedia.org",
+      "count": 1381
+    },
+    {
+      "domain": "do5.b00kmedia.ru",
+      "count": 1302
+    },
+    {
+      "domain": "www.latimes.com",
+      "count": 1244
+    },
+    {
+      "domain": "www.theguardian.com",
+      "count": 1033
+    },
+    {
+      "domain": "www.huffpost.com",
+      "count": 969
+    },
+    {
+      "domain": "www.businessinsider.com",
+      "count": 898
+    },
+    {
+      "domain": "www.forbes.com",
+      "count": 863
+    },
+    {
+      "domain": "patents.google.com",
+      "count": 855
+    },
+    {
+      "domain": "link.springer.com",
+      "count": 824
+    },
+    {
+      "domain": "www.eventbrite.com",
+      "count": 796
+    },
+    {
+      "domain": "www.chicagotribune.com",
+      "count": 768
+    },
+    {
+      "domain": "www.foxnews.com",
+      "count": 768
+    },
+    {
+      "domain": "www.dailymail.co.uk",
+      "count": 698
+    },
+    {
+      "domain": "www.ncbi.nlm.nih.gov",
+      "count": 697
+    },
+    {
+      "domain": "www.aljazeera.com",
+      "count": 695
+    },
+    {
+      "domain": "www.express.co.uk",
+      "count": 691
+    },
+    {
+      "domain": "www.theatlantic.com",
+      "count": 683
+    },
+    {
+      "domain": "en.m.wikipedia.org",
+      "count": 669
+    },
+    {
+      "domain": "www.cnet.com",
+      "count": 656
+    }
+  ],
+  "len_hist": [
+    {
+      "bucket_k_chars": 0,
+      "count": 1612652
+    },
+    {
+      "bucket_k_chars": 1,
+      "count": 815391
+    },
+    {
+      "bucket_k_chars": 2,
+      "count": 442869
+    },
+    {
+      "bucket_k_chars": 3,
+      "count": 241097
+    },
+    {
+      "bucket_k_chars": 4,
+      "count": 139976
+    },
+    {
+      "bucket_k_chars": 5,
+      "count": 87407
+    },
+    {
+      "bucket_k_chars": 6,
+      "count": 54286
+    },
+    {
+      "bucket_k_chars": 7,
+      "count": 36245
+    },
+    {
+      "bucket_k_chars": 8,
+      "count": 25818
+    },
+    {
+      "bucket_k_chars": 9,
+      "count": 19030
+    },
+    {
+      "bucket_k_chars": 10,
+      "count": 15186
+    },
+    {
+      "bucket_k_chars": 11,
+      "count": 11738
+    },
+    {
+      "bucket_k_chars": 12,
+      "count": 8907
+    },
+    {
+      "bucket_k_chars": 13,
+      "count": 7212
+    },
+    {
+      "bucket_k_chars": 14,
+      "count": 5862
+    },
+    {
+      "bucket_k_chars": 15,
+      "count": 4665
+    },
+    {
+      "bucket_k_chars": 16,
+      "count": 3939
+    },
+    {
+      "bucket_k_chars": 17,
+      "count": 3339
+    },
+    {
+      "bucket_k_chars": 18,
+      "count": 2791
+    },
+    {
+      "bucket_k_chars": 19,
+      "count": 2377
+    },
+    {
+      "bucket_k_chars": 20,
+      "count": 22386
+    }
+  ]
+}
