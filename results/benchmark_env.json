@@ -1,0 +1,12 @@
+{
+  "spark": "3.5.3",
+  "java": "17.0.21.1",
+  "python": "3.13.18",
+  "pandas": "2.2.3",
+  "cpu_count": 2,
+  "ram_gb": 12.7,
+  "spark_serializer": "JavaSerializer (default)",
+  "shuffle_partitions": "64",
+  "aqe_enabled": "true",
+  "driver_memory": "8g"
+}

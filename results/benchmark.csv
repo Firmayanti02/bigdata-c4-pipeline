@@ -1,0 +1,325 @@
+experiment,variant,scale,n_docs,run,seconds,executor_run_s,gc_s,deser_s,result_ser_s,shuffle_write_mb,shuffle_read_mb,input_mb,output_mb,spill_mb,notes
+E1_format,csv_write,2pct,71811,1,5.982,9.736,0.287,0.31,0.005,0.0,0.0,96.878,154.909,0.0,
+E1_format,csv_write,2pct,71811,2,6.321,10.97,0.274,0.337,0.003,0.0,0.0,96.878,154.909,0.0,
+E1_format,csv_size,2pct,71811,1,,,,,,,,,,,size_mb=156.12
+E1_format,csv_scan_text,2pct,71811,0,4.532,7.388,0.121,0.029,0.0,0.0,0.0,156.119,0.0,0.0,
+E1_format,csv_scan_text,2pct,71811,1,3.485,5.773,0.074,0.016,0.0,0.0,0.0,156.119,0.0,0.0,
+E1_format,csv_scan_text,2pct,71811,2,4.133,6.786,0.124,0.012,0.0,0.0,0.0,156.119,0.0,0.0,
+E1_format,csv_scan_text,2pct,71811,3,4.66,7.667,0.193,0.026,0.0,0.0,0.0,156.119,0.0,0.0,
+E1_format,csv_scan_url,2pct,71811,0,2.753,4.134,0.072,0.012,0.001,0.0,0.0,156.119,0.0,0.0,
+E1_format,csv_scan_url,2pct,71811,1,10.72,18.313,0.406,0.083,0.0,0.0,0.0,156.119,0.0,0.0,
+E1_format,csv_scan_url,2pct,71811,2,3.163,5.313,0.159,0.013,0.008,0.0,0.0,156.119,0.0,0.0,
+E1_format,csv_scan_url,2pct,71811,3,2.946,4.37,0.049,0.019,0.004,0.0,0.0,156.119,0.0,0.0,
+E1_format,json_write,2pct,71811,1,4.175,6.675,0.213,0.195,0.007,0.0,0.0,96.878,157.212,0.0,
+E1_format,json_write,2pct,71811,2,4.745,8.001,0.158,0.322,0.0,0.0,0.0,96.878,157.212,0.0,
+E1_format,json_size,2pct,71811,1,,,,,,,,,,,size_mb=158.44
+E1_format,json_scan_text,2pct,71811,0,1.9,3.065,0.016,0.013,0.0,0.0,0.0,158.441,0.0,0.0,
+E1_format,json_scan_text,2pct,71811,1,3.195,5.313,0.06,0.02,0.0,0.0,0.0,158.441,0.0,0.0,
+E1_format,json_scan_text,2pct,71811,2,2.617,4.373,0.02,0.01,0.0,0.0,0.0,158.441,0.0,0.0,
+E1_format,json_scan_text,2pct,71811,3,1.861,3.016,0.02,0.008,0.0,0.0,0.0,158.441,0.0,0.0,
+E1_format,json_scan_url,2pct,71811,0,0.699,0.969,0.0,0.012,0.0,0.0,0.0,158.441,0.0,0.0,
+E1_format,json_scan_url,2pct,71811,1,0.68,1.024,0.0,0.008,0.0,0.0,0.0,158.441,0.0,0.0,
+E1_format,json_scan_url,2pct,71811,2,0.744,1.097,0.042,0.009,0.0,0.0,0.0,158.441,0.0,0.0,
+E1_format,json_scan_url,2pct,71811,3,1.189,1.849,0.0,0.014,0.0,0.0,0.0,158.441,0.0,0.0,
+E1_format,parquet_none_write,2pct,71811,1,4.384,6.867,0.478,0.505,0.016,0.0,0.0,96.878,154.804,0.0,
+E1_format,parquet_none_write,2pct,71811,2,2.73,4.781,0.426,0.129,0.0,0.0,0.0,96.878,154.804,0.0,
+E1_format,parquet_none_size,2pct,71811,1,,,,,,,,,,,size_mb=156.01
+E1_format,parquet_none_scan_text,2pct,71811,0,1.101,1.713,0.05,0.022,0.0,0.0,0.0,150.379,0.0,0.0,
+E1_format,parquet_none_scan_text,2pct,71811,1,1.657,2.652,0.048,0.027,0.0,0.0,0.0,150.379,0.0,0.0,
+E1_format,parquet_none_scan_text,2pct,71811,2,1.853,2.812,0.0,0.029,0.0,0.0,0.0,150.379,0.0,0.0,
+E1_format,parquet_none_scan_text,2pct,71811,3,1.085,1.492,0.02,0.039,0.0,0.0,0.0,150.379,0.0,0.0,
+E1_format,parquet_none_scan_url,2pct,71811,0,0.281,0.105,0.0,0.018,0.0,0.0,0.0,5.258,0.0,0.0,
+E1_format,parquet_none_scan_url,2pct,71811,1,0.279,0.093,0.0,0.026,0.0,0.0,0.0,5.258,0.0,0.0,
+E1_format,parquet_none_scan_url,2pct,71811,2,0.227,0.068,0.0,0.017,0.0,0.0,0.0,5.258,0.0,0.0,
+E1_format,parquet_none_scan_url,2pct,71811,3,0.253,0.105,0.0,0.022,0.0,0.0,0.0,5.258,0.0,0.0,
+E1_format,parquet_snappy_write,2pct,71811,1,2.857,4.56,0.264,0.198,0.002,0.0,0.0,96.878,94.959,0.0,
+E1_format,parquet_snappy_write,2pct,71811,2,4.607,7.911,0.256,0.29,0.0,0.0,0.0,96.878,94.959,0.0,
+E1_format,parquet_snappy_size,2pct,71811,1,,,,,,,,,,,size_mb=95.70
+E1_format,parquet_snappy_scan_text,2pct,71811,0,1.436,2.17,0.0,0.023,0.0,0.0,0.0,91.864,0.0,0.0,
+E1_format,parquet_snappy_scan_text,2pct,71811,1,1.62,2.414,0.074,0.018,0.0,0.0,0.0,91.864,0.0,0.0,
+E1_format,parquet_snappy_scan_text,2pct,71811,2,1.573,2.253,0.027,0.018,0.0,0.0,0.0,91.864,0.0,0.0,
+E1_format,parquet_snappy_scan_text,2pct,71811,3,2.797,4.346,0.0,0.046,0.002,0.0,0.0,91.864,0.0,0.0,
+E1_format,parquet_snappy_scan_url,2pct,71811,0,0.262,0.109,0.0,0.026,0.0,0.0,0.0,3.676,0.0,0.0,
+E1_format,parquet_snappy_scan_url,2pct,71811,1,0.286,0.128,0.0,0.028,0.0,0.0,0.0,3.676,0.0,0.0,
+E1_format,parquet_snappy_scan_url,2pct,71811,2,0.226,0.096,0.0,0.025,0.0,0.0,0.0,3.676,0.0,0.0,
+E1_format,parquet_snappy_scan_url,2pct,71811,3,0.322,0.117,0.0,0.027,0.0,0.0,0.0,3.676,0.0,0.0,
+E1_format,parquet_gzip_write,2pct,71811,1,15.496,27.275,0.317,0.122,0.0,0.0,0.0,96.878,60.909,0.0,
+E1_format,parquet_gzip_write,2pct,71811,2,15.383,26.509,0.233,0.157,0.0,0.0,0.0,96.878,60.909,0.0,
+E1_format,parquet_gzip_size,2pct,71811,1,,,,,,,,,,,size_mb=61.38
+E1_format,parquet_gzip_scan_text,2pct,71811,0,1.886,2.969,0.04,0.022,0.0,0.0,0.0,59.004,0.0,0.0,
+E1_format,parquet_gzip_scan_text,2pct,71811,1,3.364,5.438,0.118,0.034,0.0,0.0,0.0,59.004,0.0,0.0,
+E1_format,parquet_gzip_scan_text,2pct,71811,2,1.999,2.847,0.007,0.043,0.0,0.0,0.0,59.004,0.0,0.0,
+E1_format,parquet_gzip_scan_text,2pct,71811,3,1.805,2.818,0.062,0.017,0.0,0.0,0.0,59.004,0.0,0.0,
+E1_format,parquet_gzip_scan_url,2pct,71811,0,0.239,0.131,0.0,0.018,0.0,0.0,0.0,2.356,0.0,0.0,
+E1_format,parquet_gzip_scan_url,2pct,71811,1,0.314,0.176,0.036,0.021,0.0,0.0,0.0,2.356,0.0,0.0,
+E1_format,parquet_gzip_scan_url,2pct,71811,2,0.247,0.162,0.0,0.018,0.0,0.0,0.0,2.356,0.0,0.0,
+E1_format,parquet_gzip_scan_url,2pct,71811,3,0.219,0.114,0.0,0.014,0.0,0.0,0.0,2.356,0.0,0.0,
+E1_format,parquet_zstd_write,2pct,71811,1,6.044,10.68,0.518,0.189,0.0,0.0,0.0,96.878,59.682,0.0,
+E1_format,parquet_zstd_write,2pct,71811,2,3.675,6.234,0.134,0.165,0.0,0.0,0.0,96.878,59.682,0.0,
+E1_format,parquet_zstd_size,2pct,71811,1,,,,,,,,,,,size_mb=60.15
+E1_format,parquet_zstd_scan_text,2pct,71811,0,1.268,1.918,0.0,0.019,0.0,0.0,0.0,57.836,0.0,0.0,
+E1_format,parquet_zstd_scan_text,2pct,71811,1,2.28,3.573,0.114,0.032,0.0,0.0,0.0,57.836,0.0,0.0,
+E1_format,parquet_zstd_scan_text,2pct,71811,2,1.891,3.034,0.0,0.031,0.001,0.0,0.0,57.836,0.0,0.0,
+E1_format,parquet_zstd_scan_text,2pct,71811,3,1.454,2.141,0.045,0.017,0.0,0.0,0.0,57.836,0.0,0.0,
+E1_format,parquet_zstd_scan_url,2pct,71811,0,0.267,0.123,0.0,0.018,0.0,0.0,0.0,2.356,0.0,0.0,
+E1_format,parquet_zstd_scan_url,2pct,71811,1,0.213,0.1,0.0,0.016,0.0,0.0,0.0,2.356,0.0,0.0,
+E1_format,parquet_zstd_scan_url,2pct,71811,2,0.216,0.087,0.0,0.02,0.0,0.0,0.0,2.356,0.0,0.0,
+E1_format,parquet_zstd_scan_url,2pct,71811,3,0.21,0.103,0.0,0.019,0.0,0.0,0.0,2.356,0.0,0.0,
+E1_format,csv_write,2pct,71811,1,5.895,9.709,0.214,0.337,0.0,0.0,0.0,96.878,154.909,0.0,
+E1_format,csv_write,2pct,71811,2,5.964,9.701,0.31,0.385,0.002,0.0,0.0,96.878,154.909,0.0,
+E1_format,csv_size,2pct,71811,1,,,,,,,,,,,size_mb=156.12
+E1_format,csv_scan_text,2pct,71811,0,3.575,5.822,0.055,0.013,0.0,0.0,0.0,156.119,0.0,0.0,
+E1_format,csv_scan_text,2pct,71811,1,5.545,9.938,0.172,0.011,0.0,0.0,0.0,156.119,0.0,0.0,
+E1_format,csv_scan_text,2pct,71811,2,3.209,5.448,0.089,0.011,0.0,0.0,0.0,156.119,0.0,0.0,
+E1_format,csv_scan_text,2pct,71811,3,3.242,5.477,0.091,0.007,0.0,0.0,0.0,156.119,0.0,0.0,
+E1_format,csv_scan_url,2pct,71811,0,3.762,6.471,0.167,0.013,0.0,0.0,0.0,156.119,0.0,0.0,
+E1_format,csv_scan_url,2pct,71811,1,2.958,5.084,0.148,0.012,0.013,0.0,0.0,156.119,0.0,0.0,
+E1_format,csv_scan_url,2pct,71811,2,2.15,3.531,0.072,0.008,0.0,0.0,0.0,156.119,0.0,0.0,
+E1_format,csv_scan_url,2pct,71811,3,2.085,3.368,0.043,0.011,0.0,0.0,0.0,156.119,0.0,0.0,
+E1_format,json_write,2pct,71811,1,4.465,7.434,0.162,0.168,0.003,0.0,0.0,96.878,157.212,0.0,
+E1_format,json_write,2pct,71811,2,2.707,4.405,0.118,0.186,0.0,0.0,0.0,96.878,157.212,0.0,
+E1_format,json_size,2pct,71811,1,,,,,,,,,,,size_mb=158.44
+E1_format,json_scan_text,2pct,71811,0,1.85,3.058,0.012,0.01,0.0,0.0,0.0,158.441,0.0,0.0,
+E1_format,json_scan_text,2pct,71811,1,1.813,2.968,0.014,0.011,0.0,0.0,0.0,158.441,0.0,0.0,
+E1_format,json_scan_text,2pct,71811,2,3.085,5.075,0.026,0.021,0.001,0.0,0.0,158.441,0.0,0.0,
+E1_format,json_scan_text,2pct,71811,3,2.13,3.535,0.022,0.008,0.0,0.0,0.0,158.441,0.0,0.0,
+E1_format,json_scan_url,2pct,71811,0,0.633,0.934,0.0,0.01,0.0,0.0,0.0,158.441,0.0,0.0,
+E1_format,json_scan_url,2pct,71811,1,0.623,0.927,0.016,0.007,0.0,0.0,0.0,158.441,0.0,0.0,
+E1_format,json_scan_url,2pct,71811,2,0.641,0.924,0.0,0.009,0.0,0.0,0.0,158.441,0.0,0.0,
+E1_format,json_scan_url,2pct,71811,3,0.614,0.913,0.0,0.014,0.0,0.0,0.0,158.441,0.0,0.0,
+E1_format,parquet_none_write,2pct,71811,1,2.157,3.393,0.31,0.225,0.0,0.0,0.0,96.878,154.804,0.0,
+E1_format,parquet_none_write,2pct,71811,2,3.338,4.829,0.336,0.315,0.015,0.0,0.0,96.878,154.804,0.0,
+E1_format,parquet_none_size,2pct,71811,1,,,,,,,,,,,size_mb=156.01
+E1_format,parquet_none_scan_text,2pct,71811,0,0.98,1.44,0.042,0.016,0.0,0.0,0.0,150.379,0.0,0.0,
+E1_format,parquet_none_scan_text,2pct,71811,1,0.988,1.392,0.019,0.014,0.0,0.0,0.0,150.379,0.0,0.0,
+E1_format,parquet_none_scan_text,2pct,71811,2,0.966,1.365,0.0,0.017,0.0,0.0,0.0,150.379,0.0,0.0,
+E1_format,parquet_none_scan_text,2pct,71811,3,0.995,1.409,0.04,0.016,0.002,0.0,0.0,150.379,0.0,0.0,
+E1_format,parquet_none_scan_url,2pct,71811,0,0.297,0.121,0.0,0.023,0.0,0.0,0.0,5.258,0.0,0.0,
+E1_format,parquet_none_scan_url,2pct,71811,1,0.284,0.117,0.0,0.03,0.0,0.0,0.0,5.258,0.0,0.0,
+E1_format,parquet_none_scan_url,2pct,71811,2,0.271,0.118,0.0,0.025,0.0,0.0,0.0,5.258,0.0,0.0,
+E1_format,parquet_none_scan_url,2pct,71811,3,0.203,0.066,0.0,0.021,0.001,0.0,0.0,5.258,0.0,0.0,
+E1_format,parquet_snappy_write,2pct,71811,1,2.767,4.751,0.5,0.117,0.0,0.0,0.0,96.878,94.959,0.0,
+E1_format,parquet_snappy_write,2pct,71811,2,2.024,3.21,0.068,0.12,0.0,0.0,0.0,96.878,94.959,0.0,
+E1_format,parquet_snappy_size,2pct,71811,1,,,,,,,,,,,size_mb=95.70
+E1_format,parquet_snappy_scan_text,2pct,71811,0,2.129,3.248,0.038,0.025,0.0,0.0,0.0,91.864,0.0,0.0,
+E1_format,parquet_snappy_scan_text,2pct,71811,1,2.023,3.253,0.042,0.032,0.0,0.0,0.0,91.864,0.0,0.0,
+E1_format,parquet_snappy_scan_text,2pct,71811,2,1.364,2.084,0.026,0.019,0.0,0.0,0.0,91.864,0.0,0.0,
+E1_format,parquet_snappy_scan_text,2pct,71811,3,1.334,2.099,0.022,0.015,0.0,0.0,0.0,91.864,0.0,0.0,
+E1_format,parquet_snappy_scan_url,2pct,71811,0,0.2,0.088,0.0,0.014,0.0,0.0,0.0,3.676,0.0,0.0,
+E1_format,parquet_snappy_scan_url,2pct,71811,1,0.204,0.087,0.0,0.015,0.0,0.0,0.0,3.676,0.0,0.0,
+E1_format,parquet_snappy_scan_url,2pct,71811,2,0.207,0.091,0.0,0.019,0.0,0.0,0.0,3.676,0.0,0.0,
+E1_format,parquet_snappy_scan_url,2pct,71811,3,0.253,0.127,0.0,0.02,0.0,0.0,0.0,3.676,0.0,0.0,
+E1_format,parquet_gzip_write,2pct,71811,1,14.235,24.825,0.236,0.173,0.0,0.0,0.0,96.878,60.909,0.0,
+E1_format,parquet_gzip_write,2pct,71811,2,15.915,26.573,0.22,0.271,0.0,0.0,0.0,96.878,60.909,0.0,
+E1_format,parquet_gzip_size,2pct,71811,1,,,,,,,,,,,size_mb=61.38
+E1_format,parquet_gzip_scan_text,2pct,71811,0,2.604,4.137,0.044,0.028,0.0,0.0,0.0,59.004,0.0,0.0,
+E1_format,parquet_gzip_scan_text,2pct,71811,1,1.815,2.762,0.018,0.023,0.01,0.0,0.0,59.004,0.0,0.0,
+E1_format,parquet_gzip_scan_text,2pct,71811,2,1.896,2.888,0.0,0.023,0.0,0.0,0.0,59.004,0.0,0.0,
+E1_format,parquet_gzip_scan_text,2pct,71811,3,1.887,3.042,0.046,0.015,0.0,0.0,0.0,59.004,0.0,0.0,
+E1_format,parquet_gzip_scan_url,2pct,71811,0,0.329,0.173,0.0,0.035,0.0,0.0,0.0,2.356,0.0,0.0,
+E1_format,parquet_gzip_scan_url,2pct,71811,1,0.343,0.227,0.0,0.027,0.0,0.0,0.0,2.356,0.0,0.0,
+E1_format,parquet_gzip_scan_url,2pct,71811,2,0.289,0.127,0.014,0.037,0.0,0.0,0.0,2.356,0.0,0.0,
+E1_format,parquet_gzip_scan_url,2pct,71811,3,0.223,0.113,0.0,0.014,0.0,0.0,0.0,2.356,0.0,0.0,
+E1_format,parquet_zstd_write,2pct,71811,1,3.697,6.356,0.262,0.124,0.0,0.0,0.0,96.878,59.682,0.0,
+E1_format,parquet_zstd_write,2pct,71811,2,3.551,5.692,0.116,0.195,0.0,0.0,0.0,96.878,59.682,0.0,
+E1_format,parquet_zstd_size,2pct,71811,1,,,,,,,,,,,size_mb=60.15
+E1_format,parquet_zstd_scan_text,2pct,71811,0,1.376,1.888,0.0,0.038,0.0,0.0,0.0,57.836,0.0,0.0,
+E1_format,parquet_zstd_scan_text,2pct,71811,1,1.374,2.166,0.034,0.022,0.0,0.0,0.0,57.836,0.0,0.0,
+E1_format,parquet_zstd_scan_text,2pct,71811,2,1.33,2.06,0.04,0.014,0.0,0.0,0.0,57.836,0.0,0.0,
+E1_format,parquet_zstd_scan_text,2pct,71811,3,1.296,1.972,0.007,0.021,0.0,0.0,0.0,57.836,0.0,0.0,
+E1_format,parquet_zstd_scan_url,2pct,71811,0,0.417,0.243,0.0,0.027,0.0,0.0,0.0,2.356,0.0,0.0,
+E1_format,parquet_zstd_scan_url,2pct,71811,1,0.336,0.169,0.0,0.026,0.0,0.0,0.0,2.356,0.0,0.0,
+E1_format,parquet_zstd_scan_url,2pct,71811,2,0.311,0.141,0.0,0.033,0.0,0.0,0.0,2.356,0.0,0.0,
+E1_format,parquet_zstd_scan_url,2pct,71811,3,0.182,0.095,0.0,0.017,0.0,0.0,0.0,2.356,0.0,0.0,
+E2_cleaning,builtin,17916docs,17916,0,9.373,16.327,0.213,0.04,0.001,0.0,0.0,22.694,0.0,0.0,
+E2_cleaning,builtin,17916docs,17916,1,5.155,9.186,0.077,0.015,0.0,0.0,0.0,22.694,0.0,0.0,
+E2_cleaning,builtin,17916docs,17916,2,6.982,12.72,0.104,0.009,0.0,0.0,0.0,22.694,0.0,0.0,
+E2_cleaning,builtin,17916docs,17916,3,5.245,9.165,0.091,0.005,0.0,0.0,0.0,22.694,0.0,0.0,
+E2_cleaning,python_udf,17916docs,17916,0,16.333,30.382,0.663,0.094,0.0,0.0,0.0,22.694,0.0,0.0,
+E2_cleaning,python_udf,17916docs,17916,1,4.745,8.304,0.14,0.015,0.008,0.0,0.0,22.694,0.0,0.0,
+E2_cleaning,python_udf,17916docs,17916,2,6.268,10.72,0.021,0.02,0.015,0.0,0.0,22.694,0.0,0.0,
+E2_cleaning,python_udf,17916docs,17916,3,4.313,7.543,0.0,0.038,0.0,0.0,0.0,22.694,0.0,0.0,
+E2_cleaning,pandas_udf,17916docs,17916,0,4.846,8.676,0.024,0.012,0.0,0.0,0.0,22.694,0.0,0.0,
+E2_cleaning,pandas_udf,17916docs,17916,1,6.48,11.328,0.036,0.023,0.0,0.0,0.0,22.694,0.0,0.0,
+E2_cleaning,pandas_udf,17916docs,17916,2,3.655,6.399,0.0,0.008,0.0,0.0,0.0,22.694,0.0,0.0,
+E2_cleaning,pandas_udf,17916docs,17916,3,3.677,6.486,0.0,0.008,0.0,0.0,0.0,22.694,0.0,0.0,
+E2b_serialisasi,builtin_passthrough,71811docs,71811,0,1.925,3.253,0.064,0.011,0.0,0.0,0.0,96.791,0.0,0.0,
+E2b_serialisasi,builtin_passthrough,71811docs,71811,1,1.121,1.946,0.06,0.006,0.001,0.0,0.0,96.791,0.0,0.0,
+E2b_serialisasi,builtin_passthrough,71811docs,71811,2,0.984,1.767,0.026,0.04,0.0,0.0,0.0,96.791,0.0,0.0,
+E2b_serialisasi,builtin_passthrough,71811docs,71811,3,0.733,1.204,0.038,0.003,0.0,0.0,0.0,96.791,0.0,0.0,
+E2b_serialisasi,python_udf_identity,71811docs,71811,0,3.24,5.483,0.091,0.016,0.0,0.0,0.0,96.791,0.0,0.0,
+E2b_serialisasi,python_udf_identity,71811docs,71811,1,5.073,8.73,0.183,0.019,0.0,0.0,0.0,96.791,0.0,0.0,
+E2b_serialisasi,python_udf_identity,71811docs,71811,2,3.686,6.756,0.098,0.018,0.0,0.0,0.0,96.791,0.0,0.0,
+E2b_serialisasi,python_udf_identity,71811docs,71811,3,2.796,5.044,0.042,0.007,0.0,0.0,0.0,96.791,0.0,0.0,
+E2b_serialisasi,pandas_udf_identity,71811docs,71811,0,2.718,4.69,0.06,0.014,0.0,0.0,0.0,96.791,0.0,0.0,
+E2b_serialisasi,pandas_udf_identity,71811docs,71811,1,3.157,5.728,0.06,0.024,0.0,0.0,0.0,96.791,0.0,0.0,
+E2b_serialisasi,pandas_udf_identity,71811docs,71811,2,1.746,2.997,0.032,0.007,0.0,0.0,0.0,96.791,0.0,0.0,
+E2b_serialisasi,pandas_udf_identity,71811docs,71811,3,1.766,3.02,0.023,0.012,0.0,0.0,0.0,96.791,0.0,0.0,
+E2c_arrow_batch,pandas_udf_batch500,17916docs,17916,0,4.354,7.038,0.0,0.011,0.0,0.0,0.0,22.694,0.0,0.0,maxRecordsPerBatch=500
+E2c_arrow_batch,pandas_udf_batch500,17916docs,17916,1,5.117,9.086,0.0,0.012,0.0,0.0,0.0,22.694,0.0,0.0,maxRecordsPerBatch=500
+E2c_arrow_batch,pandas_udf_batch500,17916docs,17916,2,3.625,6.317,0.018,0.01,0.0,0.0,0.0,22.694,0.0,0.0,maxRecordsPerBatch=500
+E2c_arrow_batch,pandas_udf_batch500,17916docs,17916,3,4.811,7.968,0.0,0.013,0.0,0.0,0.0,22.694,0.0,0.0,maxRecordsPerBatch=500
+E2c_arrow_batch,pandas_udf_batch10000,17916docs,17916,0,4.412,7.865,0.032,0.009,0.0,0.0,0.0,22.694,0.0,0.0,maxRecordsPerBatch=10000
+E2c_arrow_batch,pandas_udf_batch10000,17916docs,17916,1,3.703,6.436,0.0,0.011,0.0,0.0,0.0,22.694,0.0,0.0,maxRecordsPerBatch=10000
+E2c_arrow_batch,pandas_udf_batch10000,17916docs,17916,2,5.068,8.47,0.02,0.012,0.0,0.0,0.0,22.694,0.0,0.0,maxRecordsPerBatch=10000
+E2c_arrow_batch,pandas_udf_batch10000,17916docs,17916,3,4.142,7.279,0.0,0.017,0.0,0.0,0.0,22.694,0.0,0.0,maxRecordsPerBatch=10000
+E2c_arrow_batch,pandas_udf_batch50000,17916docs,17916,0,3.62,6.299,0.018,0.011,0.0,0.0,0.0,22.694,0.0,0.0,maxRecordsPerBatch=50000
+E2c_arrow_batch,pandas_udf_batch50000,17916docs,17916,1,5.102,8.588,0.0,0.012,0.0,0.0,0.0,22.694,0.0,0.0,maxRecordsPerBatch=50000
+E2c_arrow_batch,pandas_udf_batch50000,17916docs,17916,2,4.02,7.071,0.026,0.01,0.0,0.0,0.0,22.694,0.0,0.0,maxRecordsPerBatch=50000
+E2c_arrow_batch,pandas_udf_batch50000,17916docs,17916,3,3.567,6.275,0.0,0.011,0.0,0.0,0.0,22.694,0.0,0.0,maxRecordsPerBatch=50000
+E3_serializer,java_shuffle_rows,2pct,71811,0,3.294,5.629,0.061,0.036,0.001,96.209,96.209,96.791,0.0,0.0,org.apache.spark.serializer.JavaSerializer
+E3_serializer,java_shuffle_rows,2pct,71811,1,2.245,3.735,0.059,0.022,0.0,96.209,96.209,96.791,0.0,0.0,org.apache.spark.serializer.JavaSerializer
+E3_serializer,java_shuffle_rows,2pct,71811,2,2.283,3.714,0.057,0.017,0.0,96.209,96.209,96.791,0.0,0.0,org.apache.spark.serializer.JavaSerializer
+E3_serializer,java_shuffle_rows,2pct,71811,3,3.475,5.909,0.05,0.034,0.003,96.209,96.209,96.791,0.0,0.0,org.apache.spark.serializer.JavaSerializer
+E3_serializer,java_python_rdd,2pct,71811,0,4.011,6.72,0.146,0.049,0.006,0.0,0.0,92.999,0.0,0.0,org.apache.spark.serializer.JavaSerializer
+E3_serializer,java_python_rdd,2pct,71811,1,2.438,4.258,0.072,0.008,0.0,0.0,0.0,92.999,0.0,0.0,org.apache.spark.serializer.JavaSerializer
+E3_serializer,java_python_rdd,2pct,71811,2,2.334,4.105,0.078,0.011,0.0,0.0,0.0,92.999,0.0,0.0,org.apache.spark.serializer.JavaSerializer
+E3_serializer,java_python_rdd,2pct,71811,3,3.991,7.151,0.128,0.015,0.0,0.0,0.0,92.999,0.0,0.0,org.apache.spark.serializer.JavaSerializer
+E3_serializer,java_cache_MEMORY_ONLY_materialize,2pct,71811,0,3.407,,,,,,,,,,org.apache.spark.serializer.JavaSerializer; mem_mb=94.9; disk_mb=0.0
+E3_serializer,java_cache_MEMORY_ONLY_reuse,2pct,71811,0,0.318,,,,,,,,,,org.apache.spark.serializer.JavaSerializer
+E3_serializer,java_cache_MEMORY_ONLY_materialize,2pct,71811,1,3.307,,,,,,,,,,org.apache.spark.serializer.JavaSerializer; mem_mb=94.9; disk_mb=0.0
+E3_serializer,java_cache_MEMORY_ONLY_reuse,2pct,71811,1,0.269,,,,,,,,,,org.apache.spark.serializer.JavaSerializer
+E3_serializer,java_cache_MEMORY_ONLY_materialize,2pct,71811,2,3.943,,,,,,,,,,org.apache.spark.serializer.JavaSerializer; mem_mb=94.9; disk_mb=0.0
+E3_serializer,java_cache_MEMORY_ONLY_reuse,2pct,71811,2,0.491,,,,,,,,,,org.apache.spark.serializer.JavaSerializer
+E3_serializer,java_cache_MEMORY_ONLY_materialize,2pct,71811,3,2.502,,,,,,,,,,org.apache.spark.serializer.JavaSerializer; mem_mb=94.9; disk_mb=0.0
+E3_serializer,java_cache_MEMORY_ONLY_reuse,2pct,71811,3,0.319,,,,,,,,,,org.apache.spark.serializer.JavaSerializer
+E3_serializer,java_cache_MEMORY_AND_DISK_DESER_materialize,2pct,71811,0,1.647,,,,,,,,,,org.apache.spark.serializer.JavaSerializer; mem_mb=149.4; disk_mb=0.0
+E3_serializer,java_cache_MEMORY_AND_DISK_DESER_reuse,2pct,71811,0,0.085,,,,,,,,,,org.apache.spark.serializer.JavaSerializer
+E3_serializer,java_cache_MEMORY_AND_DISK_DESER_materialize,2pct,71811,1,1.634,,,,,,,,,,org.apache.spark.serializer.JavaSerializer; mem_mb=149.4; disk_mb=0.0
+E3_serializer,java_cache_MEMORY_AND_DISK_DESER_reuse,2pct,71811,1,0.075,,,,,,,,,,org.apache.spark.serializer.JavaSerializer
+E3_serializer,java_cache_MEMORY_AND_DISK_DESER_materialize,2pct,71811,2,2.339,,,,,,,,,,org.apache.spark.serializer.JavaSerializer; mem_mb=149.4; disk_mb=0.0
+E3_serializer,java_cache_MEMORY_AND_DISK_DESER_reuse,2pct,71811,2,0.127,,,,,,,,,,org.apache.spark.serializer.JavaSerializer
+E3_serializer,java_cache_MEMORY_AND_DISK_DESER_materialize,2pct,71811,3,2.599,,,,,,,,,,org.apache.spark.serializer.JavaSerializer; mem_mb=149.4; disk_mb=0.0
+E3_serializer,java_cache_MEMORY_AND_DISK_DESER_reuse,2pct,71811,3,0.126,,,,,,,,,,org.apache.spark.serializer.JavaSerializer
+E3_serializer,java_cache_DISK_ONLY_materialize,2pct,71811,0,2.691,,,,,,,,,,org.apache.spark.serializer.JavaSerializer; mem_mb=0.0; disk_mb=94.9
+E3_serializer,java_cache_DISK_ONLY_reuse,2pct,71811,0,0.277,,,,,,,,,,org.apache.spark.serializer.JavaSerializer
+E3_serializer,java_cache_DISK_ONLY_materialize,2pct,71811,1,2.477,,,,,,,,,,org.apache.spark.serializer.JavaSerializer; mem_mb=0.0; disk_mb=94.9
+E3_serializer,java_cache_DISK_ONLY_reuse,2pct,71811,1,0.54,,,,,,,,,,org.apache.spark.serializer.JavaSerializer
+E3_serializer,java_cache_DISK_ONLY_materialize,2pct,71811,2,3.426,,,,,,,,,,org.apache.spark.serializer.JavaSerializer; mem_mb=0.0; disk_mb=94.9
+E3_serializer,java_cache_DISK_ONLY_reuse,2pct,71811,2,0.563,,,,,,,,,,org.apache.spark.serializer.JavaSerializer
+E3_serializer,java_cache_DISK_ONLY_materialize,2pct,71811,3,3.703,,,,,,,,,,org.apache.spark.serializer.JavaSerializer; mem_mb=0.0; disk_mb=94.9
+E3_serializer,java_cache_DISK_ONLY_reuse,2pct,71811,3,0.266,,,,,,,,,,org.apache.spark.serializer.JavaSerializer
+E3_serializer,kryo_shuffle_rows,2pct,71811,0,2.771,4.668,0.073,0.03,0.0,96.209,96.209,96.791,0.0,0.0,org.apache.spark.serializer.KryoSerializer
+E3_serializer,kryo_shuffle_rows,2pct,71811,1,3.346,5.483,0.104,0.054,0.005,96.209,96.209,96.791,0.0,0.0,org.apache.spark.serializer.KryoSerializer
+E3_serializer,kryo_shuffle_rows,2pct,71811,2,3.525,6.21,0.14,0.028,0.002,96.209,96.209,96.791,0.0,0.0,org.apache.spark.serializer.KryoSerializer
+E3_serializer,kryo_shuffle_rows,2pct,71811,3,2.645,4.518,0.092,0.031,0.002,96.209,96.209,96.791,0.0,0.0,org.apache.spark.serializer.KryoSerializer
+E3_serializer,kryo_python_rdd,2pct,71811,0,3.513,6.403,0.072,0.008,0.0,0.0,0.0,92.999,0.0,0.0,org.apache.spark.serializer.KryoSerializer
+E3_serializer,kryo_python_rdd,2pct,71811,1,3.207,5.523,0.128,0.012,0.0,0.0,0.0,92.999,0.0,0.0,org.apache.spark.serializer.KryoSerializer
+E3_serializer,kryo_python_rdd,2pct,71811,2,2.422,4.227,0.083,0.008,0.0,0.0,0.0,92.999,0.0,0.0,org.apache.spark.serializer.KryoSerializer
+E3_serializer,kryo_python_rdd,2pct,71811,3,2.105,3.735,0.042,0.011,0.0,0.0,0.0,92.999,0.0,0.0,org.apache.spark.serializer.KryoSerializer
+E3_serializer,kryo_cache_MEMORY_ONLY_materialize,2pct,71811,0,3.055,,,,,,,,,,org.apache.spark.serializer.KryoSerializer; mem_mb=94.9; disk_mb=0.0
+E3_serializer,kryo_cache_MEMORY_ONLY_reuse,2pct,71811,0,0.352,,,,,,,,,,org.apache.spark.serializer.KryoSerializer
+E3_serializer,kryo_cache_MEMORY_ONLY_materialize,2pct,71811,1,3.773,,,,,,,,,,org.apache.spark.serializer.KryoSerializer; mem_mb=94.9; disk_mb=0.0
+E3_serializer,kryo_cache_MEMORY_ONLY_reuse,2pct,71811,1,0.422,,,,,,,,,,org.apache.spark.serializer.KryoSerializer
+E3_serializer,kryo_cache_MEMORY_ONLY_materialize,2pct,71811,2,3.166,,,,,,,,,,org.apache.spark.serializer.KryoSerializer; mem_mb=94.9; disk_mb=0.0
+E3_serializer,kryo_cache_MEMORY_ONLY_reuse,2pct,71811,2,0.283,,,,,,,,,,org.apache.spark.serializer.KryoSerializer
+E3_serializer,kryo_cache_MEMORY_ONLY_materialize,2pct,71811,3,2.946,,,,,,,,,,org.apache.spark.serializer.KryoSerializer; mem_mb=94.9; disk_mb=0.0
+E3_serializer,kryo_cache_MEMORY_ONLY_reuse,2pct,71811,3,0.302,,,,,,,,,,org.apache.spark.serializer.KryoSerializer
+E3_serializer,kryo_cache_MEMORY_AND_DISK_DESER_materialize,2pct,71811,0,1.835,,,,,,,,,,org.apache.spark.serializer.KryoSerializer; mem_mb=149.4; disk_mb=0.0
+E3_serializer,kryo_cache_MEMORY_AND_DISK_DESER_reuse,2pct,71811,0,0.072,,,,,,,,,,org.apache.spark.serializer.KryoSerializer
+E3_serializer,kryo_cache_MEMORY_AND_DISK_DESER_materialize,2pct,71811,1,2.903,,,,,,,,,,org.apache.spark.serializer.KryoSerializer; mem_mb=149.4; disk_mb=0.0
+E3_serializer,kryo_cache_MEMORY_AND_DISK_DESER_reuse,2pct,71811,1,0.104,,,,,,,,,,org.apache.spark.serializer.KryoSerializer
+E3_serializer,kryo_cache_MEMORY_AND_DISK_DESER_materialize,2pct,71811,2,2.135,,,,,,,,,,org.apache.spark.serializer.KryoSerializer; mem_mb=149.4; disk_mb=0.0
+E3_serializer,kryo_cache_MEMORY_AND_DISK_DESER_reuse,2pct,71811,2,0.07,,,,,,,,,,org.apache.spark.serializer.KryoSerializer
+E3_serializer,kryo_cache_MEMORY_AND_DISK_DESER_materialize,2pct,71811,3,1.82,,,,,,,,,,org.apache.spark.serializer.KryoSerializer; mem_mb=149.4; disk_mb=0.0
+E3_serializer,kryo_cache_MEMORY_AND_DISK_DESER_reuse,2pct,71811,3,0.062,,,,,,,,,,org.apache.spark.serializer.KryoSerializer
+E3_serializer,kryo_cache_DISK_ONLY_materialize,2pct,71811,0,2.89,,,,,,,,,,org.apache.spark.serializer.KryoSerializer; mem_mb=0.0; disk_mb=94.9
+E3_serializer,kryo_cache_DISK_ONLY_reuse,2pct,71811,0,0.362,,,,,,,,,,org.apache.spark.serializer.KryoSerializer
+E3_serializer,kryo_cache_DISK_ONLY_materialize,2pct,71811,1,4.045,,,,,,,,,,org.apache.spark.serializer.KryoSerializer; mem_mb=0.0; disk_mb=94.9
+E3_serializer,kryo_cache_DISK_ONLY_reuse,2pct,71811,1,0.541,,,,,,,,,,org.apache.spark.serializer.KryoSerializer
+E3_serializer,kryo_cache_DISK_ONLY_materialize,2pct,71811,2,3.354,,,,,,,,,,org.apache.spark.serializer.KryoSerializer; mem_mb=0.0; disk_mb=94.9
+E3_serializer,kryo_cache_DISK_ONLY_reuse,2pct,71811,2,0.266,,,,,,,,,,org.apache.spark.serializer.KryoSerializer
+E3_serializer,kryo_cache_DISK_ONLY_materialize,2pct,71811,3,3.05,,,,,,,,,,org.apache.spark.serializer.KryoSerializer; mem_mb=0.0; disk_mb=94.9
+E3_serializer,kryo_cache_DISK_ONLY_reuse,2pct,71811,3,0.332,,,,,,,,,,org.apache.spark.serializer.KryoSerializer
+E4_dedup,dropDuplicates,10pct,339722,0,34.761,64.727,0.626,0.138,0.002,489.433,489.433,434.473,0.0,0.0,
+E4_dedup,dropDuplicates,10pct,339722,1,26.598,48.011,0.388,0.077,0.0,489.433,489.433,434.473,0.0,0.0,
+E4_dedup,dropDuplicates,10pct,339722,2,25.722,47.978,0.454,0.081,0.0,489.433,489.433,434.473,0.0,0.0,
+E4_dedup,dropDuplicates,10pct,339722,3,31.22,57.378,0.428,0.057,0.0,489.433,489.433,434.473,0.0,0.0,
+E4_dedup,hash_index_join,10pct,339722,0,34.21,59.275,0.587,0.059,0.021,22.575,22.575,848.696,0.0,0.0,
+E4_dedup,hash_index_join,10pct,339722,1,20.905,35.857,0.376,0.043,0.017,22.575,22.575,848.696,0.0,0.0,
+E4_dedup,hash_index_join,10pct,339722,2,23.581,41.694,0.426,0.055,0.01,22.575,22.575,848.696,0.0,0.0,
+E4_dedup,hash_index_join,10pct,339722,3,20.417,33.086,0.486,0.066,0.006,22.575,22.575,848.696,0.0,0.0,
+E4_dedup,dropDuplicates,25pct,847522,1,79.357,157.236,0.868,0.16,0.0,1221.625,1221.625,1084.977,0.0,0.0,
+E4_dedup,dropDuplicates,25pct,847522,2,66.876,131.694,0.899,0.155,0.006,1221.625,1221.625,1084.977,0.0,0.0,
+E4_dedup,hash_index_join,25pct,847522,1,48.907,93.935,0.782,0.079,0.039,56.042,56.042,2118.252,0.0,0.0,
+E4_dedup,hash_index_join,25pct,847522,2,49.936,94.038,0.822,0.074,0.033,56.042,56.042,2118.252,0.0,0.0,
+E4_dedup,minhash_lsh_subset,3925docs_domain_subset,3925,1,43.8,,,,,,,,,,"dari Peran 3 (dedup_stats.json), subset 3 domain, bukan data penuh; bukan perbandingan setara dengan exact dedup"
+E5_partition,shuffle_partitions_4,10pct,339722,0,16.828,28.379,0.2,0.04,0.0,22.273,22.273,414.016,0.0,0.0,AQE off
+E5_partition,shuffle_partitions_4,10pct,339722,1,15.804,26.743,0.205,0.032,0.0,22.273,22.273,414.016,0.0,0.0,AQE off
+E5_partition,shuffle_partitions_4,10pct,339722,2,16.065,27.711,0.192,0.031,0.001,22.273,22.273,414.016,0.0,0.0,AQE off
+E5_partition,shuffle_partitions_4,10pct,339722,3,16.541,28.671,0.214,0.036,0.0,22.273,22.273,414.016,0.0,0.0,AQE off
+E5_partition,shuffle_partitions_16,10pct,339722,0,16.462,29.29,0.175,0.066,0.0,22.408,22.408,414.016,0.0,0.0,AQE off
+E5_partition,shuffle_partitions_16,10pct,339722,1,22.874,42.303,0.305,0.065,0.0,22.408,22.408,414.016,0.0,0.0,AQE off
+E5_partition,shuffle_partitions_16,10pct,339722,2,16.299,29.468,0.225,0.07,0.0,22.408,22.408,414.016,0.0,0.0,AQE off
+E5_partition,shuffle_partitions_16,10pct,339722,3,17.381,31.453,0.282,0.062,0.0,22.408,22.408,414.016,0.0,0.0,AQE off
+E5_partition,shuffle_partitions_64,10pct,339722,0,16.788,29.628,0.293,0.215,0.001,22.575,22.575,414.016,0.0,0.0,AQE off
+E5_partition,shuffle_partitions_64,10pct,339722,1,17.079,30.473,0.275,0.219,0.003,22.575,22.575,414.016,0.0,0.0,AQE off
+E5_partition,shuffle_partitions_64,10pct,339722,2,16.983,30.341,0.285,0.27,0.002,22.575,22.575,414.016,0.0,0.0,AQE off
+E5_partition,shuffle_partitions_64,10pct,339722,3,16.611,29.524,0.257,0.209,0.0,22.575,22.575,414.016,0.0,0.0,AQE off
+E5_partition,shuffle_partitions_256,10pct,339722,0,18.074,31.41,0.208,0.88,0.004,22.728,22.728,414.016,0.0,0.0,AQE off
+E5_partition,shuffle_partitions_256,10pct,339722,1,18.534,31.726,0.213,1.316,0.013,22.728,22.728,414.016,0.0,0.0,AQE off
+E5_partition,shuffle_partitions_256,10pct,339722,2,18.505,30.027,0.221,1.737,0.019,22.728,22.728,414.016,0.0,0.0,AQE off
+E5_partition,shuffle_partitions_256,10pct,339722,3,17.189,27.15,0.181,1.021,0.003,22.728,22.728,414.016,0.0,0.0,AQE off
+E5_partition,repartition_write_2,10pct,339722,1,19.865,35.367,0.672,0.243,0.0,462.949,462.949,434.473,431.2,0.0,
+E5_partition,repartition_write_2,10pct,339722,2,25.42,42.321,0.682,0.117,0.004,462.949,462.949,434.473,431.2,0.0,
+E5_partition,repartition_write_2_files,10pct,339722,1,,,,,,,,,,,files=2; total_mb=434.6; avg_mb_per_file=217.28
+E5_partition,repartition_scan_2,10pct,339722,0,5.122,9.856,0.174,0.021,0.0,0.0,0.0,411.751,0.0,0.0,
+E5_partition,repartition_scan_2,10pct,339722,1,7.391,14.304,0.0,0.03,0.0,0.0,0.0,411.751,0.0,0.0,
+E5_partition,repartition_scan_2,10pct,339722,2,5.421,10.19,0.07,0.044,0.0,0.0,0.0,411.751,0.0,0.0,
+E5_partition,repartition_scan_2,10pct,339722,3,5.938,11.324,0.046,0.018,0.0,0.0,0.0,411.751,0.0,0.0,
+E5_partition,repartition_write_8,10pct,339722,1,21.442,37.851,0.408,0.62,0.002,462.967,462.967,434.473,431.426,0.0,
+E5_partition,repartition_write_8,10pct,339722,2,19.488,35.179,0.222,0.427,0.0,462.967,462.967,434.473,431.426,0.0,
+E5_partition,repartition_write_8_files,10pct,339722,1,,,,,,,,,,,files=8; total_mb=434.8; avg_mb_per_file=54.35
+E5_partition,repartition_scan_8,10pct,339722,0,7.676,14.927,0.08,0.019,0.0,0.0,0.0,411.978,0.0,0.0,
+E5_partition,repartition_scan_8,10pct,339722,1,5.398,10.435,0.08,0.02,0.0,0.0,0.0,411.978,0.0,0.0,
+E5_partition,repartition_scan_8,10pct,339722,2,9.795,18.464,0.266,0.081,0.003,0.0,0.0,411.978,0.0,0.0,
+E5_partition,repartition_scan_8,10pct,339722,3,5.51,10.612,0.14,0.018,0.0,0.0,0.0,411.978,0.0,0.0,
+E5_partition,repartition_write_32,10pct,339722,1,23.809,43.28,0.59,2.221,0.014,463.025,463.025,434.473,431.947,0.0,
+E5_partition,repartition_write_32,10pct,339722,2,23.809,42.133,0.282,1.548,0.004,463.025,463.025,434.473,431.947,0.0,
+E5_partition,repartition_write_32_files,10pct,339722,1,,,,,,,,,,,files=32; total_mb=435.3; avg_mb_per_file=13.60
+E5_partition,repartition_scan_32,10pct,339722,0,9.193,16.937,0.172,0.049,0.0,0.0,0.0,413.002,0.0,0.0,
+E5_partition,repartition_scan_32,10pct,339722,1,6.388,11.707,0.184,0.02,0.0,0.0,0.0,413.002,0.0,0.0,
+E5_partition,repartition_scan_32,10pct,339722,2,9.267,17.28,0.292,0.018,0.0,0.0,0.0,413.002,0.0,0.0,
+E5_partition,repartition_scan_32,10pct,339722,3,6.233,11.146,0.206,0.02,0.0,0.0,0.0,413.002,0.0,0.0,
+E5_partition,repartition_write_128,10pct,339722,1,30.991,49.148,0.41,7.144,0.025,463.124,463.124,434.473,432.661,0.0,
+E5_partition,repartition_write_128,10pct,339722,2,28.338,44.741,0.547,7.74,0.144,463.124,463.124,434.473,432.661,0.0,
+E5_partition,repartition_write_128_files,10pct,339722,1,,,,,,,,,,,files=128; total_mb=436.0; avg_mb_per_file=3.41
+E5_partition,repartition_scan_128,10pct,339722,0,7.13,12.973,0.208,0.029,0.0,0.0,0.0,415.0,0.0,0.0,
+E5_partition,repartition_scan_128,10pct,339722,1,8.414,15.631,0.29,0.041,0.0,0.0,0.0,415.0,0.0,0.0,
+E5_partition,repartition_scan_128,10pct,339722,2,8.279,15.685,0.362,0.026,0.0,0.0,0.0,415.0,0.0,0.0,
+E5_partition,repartition_scan_128,10pct,339722,3,7.155,13.182,0.209,0.043,0.0,0.0,0.0,415.0,0.0,0.0,
+E5_partition,repartition_write_512,10pct,339722,1,51.198,64.145,0.802,32.629,1.089,463.709,463.709,434.473,434.929,0.0,
+E5_partition,repartition_write_512,10pct,339722,2,52.176,63.303,0.739,34.758,0.063,463.709,463.709,434.473,434.929,0.0,
+E5_partition,repartition_write_512_files,10pct,339722,1,,,,,,,,,,,files=512; total_mb=438.3; avg_mb_per_file=0.86
+E5_partition,repartition_scan_512,10pct,339722,0,9.311,17.734,0.242,0.074,0.0,0.001,0.001,420.102,0.0,0.0,
+E5_partition,repartition_scan_512,10pct,339722,1,6.054,11.268,0.101,0.042,0.0,0.001,0.001,420.102,0.0,0.0,
+E5_partition,repartition_scan_512,10pct,339722,2,7.869,14.863,0.144,0.066,0.0,0.001,0.001,420.102,0.0,0.0,
+E5_partition,repartition_scan_512,10pct,339722,3,6.212,11.428,0.144,0.038,0.002,0.001,0.001,420.102,0.0,0.0,
+E6_scalability,hash_index_write,2pct_silver,68283,0,3.663,6.345,0.07,0.09,0.0,4.582,4.582,87.52,4.624,0.0,
+E6_scalability,hash_index_write,2pct_silver,68283,1,3.713,6.082,0.068,0.169,0.0,4.582,4.582,87.52,4.624,0.0,
+E6_scalability,hash_index_write,2pct_silver,68283,2,4.873,8.499,0.128,0.204,0.0,4.582,4.582,87.52,4.624,0.0,
+E6_scalability,hash_index_write,2pct_silver,68283,3,3.021,4.936,0.054,0.12,0.0,4.582,4.582,87.52,4.624,0.0,
+E6_scalability,hash_index_write,10pct_silver,339722,0,16.024,28.822,0.158,0.113,0.0,22.575,22.575,414.016,22.979,0.0,
+E6_scalability,hash_index_write,10pct_silver,339722,1,15.644,28.046,0.145,0.117,0.0,22.575,22.575,414.016,22.979,0.0,
+E6_scalability,hash_index_write,10pct_silver,339722,2,15.773,28.325,0.152,0.096,0.0,22.575,22.575,414.016,22.979,0.0,
+E6_scalability,hash_index_write,10pct_silver,339722,3,16.056,28.581,0.117,0.099,0.0,22.575,22.575,414.016,22.979,0.0,
+E6_scalability,hash_index_write,25pct_silver,847522,1,37.528,73.904,0.476,0.129,0.0,56.042,56.042,1032.913,57.257,0.0,
+E6_scalability,hash_index_write,50pct_silver,1693248,1,89.152,176.218,2.258,0.373,0.001,111.627,111.627,2062.798,113.95,0.0,
+E6_scalability,builtin_clean,0.25_of_bronze2pct,18169,0,6.963,12.814,0.094,0.003,0.0,0.0,0.0,23.526,0.0,0.0,
+E6_scalability,builtin_clean,0.25_of_bronze2pct,18169,1,10.219,19.563,0.197,0.004,0.0,0.0,0.0,23.526,0.0,0.0,
+E6_scalability,builtin_clean,0.25_of_bronze2pct,18169,2,5.297,9.64,0.057,0.003,0.0,0.0,0.0,23.526,0.0,0.0,
+E6_scalability,builtin_clean,0.25_of_bronze2pct,18169,3,7.738,14.539,0.152,0.005,0.0,0.0,0.0,23.526,0.0,0.0,
+E6_scalability,builtin_clean,0.5_of_bronze2pct,35987,1,13.724,23.272,0.183,0.006,0.0,0.0,0.0,46.77,0.0,0.0,
+E6_scalability,builtin_clean,0.5_of_bronze2pct,35987,2,11.074,19.249,0.139,0.003,0.0,0.0,0.0,46.77,0.0,0.0,
+E6_scalability,builtin_clean,1.0_of_bronze2pct,71811,1,22.637,41.056,0.253,0.012,0.0,0.0,0.0,96.791,0.0,0.0,
+E6_scalability,builtin_clean,1.0_of_bronze2pct,71811,2,21.306,38.67,0.221,0.003,0.0,0.0,0.0,96.791,0.0,0.0,
+E6_scalability,builtin_clean,100pct_full_Peran2,3563173,1,3298.1,,,,,,,,,,"dari Peran 2, data penuh, 1 run; operasi sedikit berbeda (ikut text_len dan word_count)"
+E6_scalability,hash_index_write,100pct_full_Peran3,3388384,1,205.0,,,,,,,,,,"dari Peran 3, data penuh, 1 run"
+E6_scalability,minhash_lsh_subset,420docs,420,1,7.3,,,,,,,,,,"dari Peran 3 (scaling), subset domain"
+E6_scalability,minhash_lsh_subset,1047docs,1047,1,9.3,,,,,,,,,,"dari Peran 3 (scaling), subset domain"
+E6_scalability,minhash_lsh_subset,2167docs,2167,1,14.3,,,,,,,,,,"dari Peran 3 (scaling), subset domain"
+E6_scalability,minhash_lsh_subset,4225docs,4225,1,43.8,,,,,,,,,,"dari Peran 3 (scaling), subset domain"
+E7_pandas,pandas_read_parquet,e2_input,17916,1,0.974,,,,,,,,,,
+E7_pandas,pandas_clean_regex,e2_input,17916,1,4.951,,,,,,,,,,rss_delta_mb=244; proyeksi_100pct_gb=47.4; ram_total_gb=12.7
+E7_pandas,pandas_read_parquet,bronze_sample_2pct,71811,1,2.678,,,,,,,,,,
+E7_pandas,pandas_clean_regex,bronze_sample_2pct,71811,1,16.081,,,,,,,,,,rss_delta_mb=516; proyeksi_100pct_gb=25.0; ram_total_gb=12.7
